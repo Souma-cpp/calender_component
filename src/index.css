@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap');
+
+:root {
+  --black: #0a0a0a;
+  --black-soft: #141414;
+  --black-card: #1a1a1a;
+  --dark: #242424;
+  --gray: #555;
+  --gray-light: #888;
+  --gray-muted: #aaa;
+  --gray-faint: #ccc;
+  --white: #f5f5f5;
+  --pure-white: #fff;
+
+  --orange: #fb923c;
+  --orange-deep: #ea580c;
+  --orange-light: #fdba74;
+  --orange-pale: rgba(251,146,60,0.10);
+  --orange-soft: rgba(251,146,60,0.20);
+  --orange-glow: rgba(251,146,60,0.40);
+
+  --amber: #f59e0b;
+  --green: #22c55e;
+
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-font-smoothing: antialiased; }
+html, body, #root { width: 100%; height: 100vh; overflow: hidden; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--black);
+  color: var(--white);
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+::selection { background: var(--orange); color: var(--black); }
+*::-webkit-scrollbar { display: none; }
+* { -ms-overflow-style: none; scrollbar-width: none; }
